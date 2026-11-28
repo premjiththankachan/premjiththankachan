@@ -1,56 +1,70 @@
 
-<div align="center">
+<h1 align="center">Hey there! 👋 I'm Premjith</h1>
 
-# 🌌 PREMJITH'S UNIVERSE
+<h3 align="center">
+  🚀 Tech Enthusiast | AI Explorer | Aspiring Developer
+</h3>
 
-### Beyond the Code. Into the Future. 🚀
-
-<img src="./assets/space-orbit.svg" width="100%" alt="Premjith's animated skill galaxy"/>
-
-### 👨‍🚀 AI Explorer | Developer | Automation Enthusiast
-
-*Exploring technology, building intelligent applications, and turning ideas into reality.*
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+AI-Powered+Applications;Learning+Python+%26+JavaScript;Exploring+APIs+%26+MCP;Turning+Ideas+Into+Reality" />
+</p>
 
 ---
 
-## 🪐 EXPLORE MY TECHNICAL UNIVERSE
+## 👨‍💻 About Me
 
-| Planet | Technology |
-|---|---|
-| ☿ Mercury | Python |
-| ♀ Venus | JavaScript |
-| 🌍 Earth | React |
-| ♂ Mars | HTML & CSS |
-| ♃ Jupiter | Artificial Intelligence |
-| ♄ Saturn | APIs & MCP |
-| ♆ Neptune | Git & GitHub |
-| ♅ Uranus | Supabase & Databases |
-| ♇ Pluto | n8n Automation |
+- 🤖 Interested in Artificial Intelligence and Generative AI.
+- 💻 Exploring Web and App Development.
+- ⚙️ Learning workflow automation and AI agents.
+- 🔗 Exploring APIs, MCP and backend integrations.
+- 🚀 Interested in building SaaS products.
+- 🌱 Continuously learning new technologies.
 
-## 🚀 CURRENTLY EXPLORING
+## 🛠️ Tech Stack & Tools
 
-- Artificial Intelligence & Generative AI
-- AI Agents and MCP
-- Web & Application Development
-- Backend and API Integration
-- Workflow Automation
-- Open-source technologies
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,github,vscode,supabase,firebase" />
+</p>
 
-## 🌐 CONNECT WITH ME
+## 🧠 Currently Exploring
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+- Artificial Intelligence & LLMs
+- Model Context Protocol (MCP)
+- Python Programming
+- API Integration
+- Automation with n8n
+- Lovable & AI App Builders
+- Database & Backend Development
+
+## 🚀 Featured Projects
+
+<!-- Add your GitHub project links here -->
+
+- 🤖 AI-powered Applications
+- 🌐 Web Development Projects
+- ⚙️ Workflow Automation
+- 📚 Language Learning Applications
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+## 🌐 Connect With Me
+
+- 💼 LinkedIn: Add your link
+- 📸 Instagram: Add your link
+- 🐙 GitHub: https://github.com/YOUR_USERNAME
 
 ---
 
-<div align="center">
-
-### ✨ THANKS FOR VISITING MY UNIVERSE ✨
-
-**Keep Learning. Keep Building. Keep Exploring.**
-
-⭐ If you like my projects, consider giving them a star!
-
-</div>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br/>
+  <b>Keep Learning | Keep Building | Keep Growing 🚀</b>
+</p>
